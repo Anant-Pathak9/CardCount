@@ -1,0 +1,26 @@
+var count=0;
+function cc(card){
+    switch(card){
+        case 2:
+        case 3:
+        case 4:
+        case 5:
+        case 6:
+            count++;
+            break;
+        case 10:
+        case "K":
+        case "Q":
+        case "A":
+        case "J":
+            count--;
+            break;
+    }
+    var holdbet="hold";
+    if(count>0){
+        holdbet="bet";
+    }
+    return count +" " + holdbet;
+}
+cc(3);cc("j");cc("k");cc("Q");cc("6");
+console.log(cc('k'));
